@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://kit.fontawesome.com/4d82da831b.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./src/style.css">
+    <title>threejs-portfolio</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id = "app-canva"></canvas>
+    </div>
+
+    <div class="info-board-button hidden"><i class="fa-solid fa-caret-down"></i></div>
+
+    <div class="info-board">
+      <div class="line">
+        <p>
+          Use <span class="buttons">WASD (↑←↓→):</span> to move
+        </p>
+      </div>
+      <div class="line">
+        <p>
+          Hold <span class="buttons">Shift</span> with movement keys to jump short distance
+        </p>
+      </div>
+      <div class="line">
+        <p>
+          And have fun! <span class="buttons">Click</span> on things to explore!
+        </p>
+      </div>
+    </div>
+
+    <div class="change-mode-button day">
+      <i class="fa-solid fa-cloud-sun"></i>
+      <i class="fa-solid fa-cloud-moon"></i>
+    </div>
+
+    <div class="popup-screen hidden">
+      <div class="popup-container">
+        <div class="head">
+          <h1 class = "popup-title">Project 1</h1>
+          <button type = "button" class = "popup-exit-button">Exit</button>
+        </div>
+        <div class="body">
+          <div class="popup-description">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat 
+            cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+          </div>
+          <div class="popup-link-container hidden">Link: <a href="#" target = "_blank" rel = "noopener noreferrer" class = "popup-link"></a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="loading-screen">
+      <h1>Loading...</h1>
+      <canvas id="dotlottie-canvas-loading" style="width: 450px; height: 450px;"></canvas>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
